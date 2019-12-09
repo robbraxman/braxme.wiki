@@ -10,6 +10,6 @@ The infrastructure of this program was specifically designed for Amazon AWS. Thi
 
 There is a test server running this source code at https://opensource.brax.me. This is using the same live database data as the regular site at https://brax.me to demonstrate that matching features work identically.
 
-The enterprise version however has additional features that are isolated and operate independently from the base feature set including Live Streaming, Audio broadcasting, SocialVision, SecureNet, e-Commerce Stores, Forms management, staff management, Industry specific features and more. That version is not open source.
+The enterprise version however has additional features that are isolated and operate independently from the base feature set including Live Streaming, Audio broadcasting, SocialVision, Websites, SecureNet, e-Commerce Stores, Forms management, staff management, Industry specific features and more. That version is not open source.
 
 This version is intended to run as a web app. The enterprise version has an iOS and Android app web-view front end that adds swipe functionality and iOS/Android push notifications.
