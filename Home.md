@@ -2,7 +2,7 @@
 
 This software has been released with a GPLv3 license. This is free software.
 
-The Brax.Me program is a derivative work of the Brax.Me - Enterprise Edition. The two are identical in operation and share the same database --  except that the enterprise version has additional features that have not been included here.
+This Brax.Me program is a derivative work of the Brax.Me - Enterprise Edition. The two are identical in operation and share the same database --  except that the enterprise version has additional features that have not been included here.
 
 Security features on both versions are identical. 
 
