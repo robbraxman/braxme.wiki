@@ -6,3 +6,9 @@ The Brax.Me program is a derivative work of the Brax.Me - Enterprise Edition. Th
 
 Security features on both versions are identical. 
 
+The infrastructure of this program was specifically designed for Amazon AWS. This assumes AWS functionality, VPC, and a MySQL Database provided by Amazon RDS.
+
+There is a test server running this source code at https://opensource.brax.me. This is using the same live database data as the regular site at https://brax.me to demonstrate that matching features work identically.
+
+The enterprise version however has additional features that are isolated and operate independently from the base feature set including Live Streaming, SocialVision, SecureNet, e-Commerce Stores. That version is not open source.
+ 
